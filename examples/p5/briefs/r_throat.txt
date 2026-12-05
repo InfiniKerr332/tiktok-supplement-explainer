@@ -1,0 +1,3 @@
+STYLE: realistic 3D medical / scientific illustration, like a high-end biology documentary render (as you would find on Google Images for this subject), cinematic soft lighting, subsurface scattering, shallow depth of field, accurate anatomy, clean and not gory. No text, no labels, no letters, no watermark.
+
+Vertical 9:16 full-frame (portrait 1024x1536). Camera view looking straight down the inside of the human esophagus: a smooth glistening deep-pink muscular tube with soft longitudinal folds, receding into darkness at the centre, wet mucus sheen, warm light from behind the camera.

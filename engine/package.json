@@ -1,0 +1,1 @@
+{ "name": "supplement-explainer-engine", "private": true, "type": "module", "dependencies": { "esbuild": "^0.24.0" } }

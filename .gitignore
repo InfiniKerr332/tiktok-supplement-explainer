@@ -1,0 +1,13 @@
+node_modules/
+episodes/
+*.mp4
+*.wav
+*.mp3
+*.npy
+*.log
+*.log.json
+heard.txt
+template/test.mp4
+examples/*/art/
+examples/*/data/
+!engine/sfx/**/*.wav

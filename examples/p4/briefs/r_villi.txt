@@ -1,0 +1,3 @@
+STYLE: realistic 3D medical / scientific illustration, like a high-end biology documentary or textbook render (as you would find on Google Images for this subject), cinematic soft lighting, subsurface scattering, shallow depth of field, accurate anatomy, clean and not gory. No text, no labels, no letters, no watermark.
+
+Vertical 9:16 full-frame (portrait 1024x1536). Microscopic close-up of the intestinal lining: a forest of finger-like VILLI rising from the bottom half of the image, soft pink with fine capillary detail, glistening mucus layer, depth of field (front villi sharp, back villi soft). The upper half is open space (the gut lumen) with a soft warm haze, empty.
